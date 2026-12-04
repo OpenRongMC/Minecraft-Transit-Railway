@@ -3,6 +3,13 @@
 简体中文 · [English](./README.en.md)
 
 
+
+> [!NOTE]
+> **非官方第三方移植与来源声明**：本仓库是由 **OpenRongMC** 维护的 Minecraft **26.3 Fabric** 非官方移植版，基于上游项目 **[我的世界铁路 (Minecraft Transit Railway)](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway)** 二次适配（修改日期：2026-11 / 2026-12）。
+> - **源项目仓库**：[https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway)
+> - **源项目作者**：Jonathan Ho (jonafanho) & Minecraft-Transit-Railway Contributors
+> - **开源协议**：完整保留上游 **[MIT 协议](./LICENSE-UPSTREAM-MIT)** 与原作者版权声明；OpenRongMC 移植版整体按 [GNU GPL-3.0](./LICENSE) 公开发布。
+
 我的世界铁路（Minecraft Transit Railway，MTR）让你在 Minecraft 里建造自己的公共交通系统。布设轨道、站台和侧线，设置路线与时刻表，让列车、轮船、缆车和飞机自动运行。交通模拟与 Minecraft 实例分开运行，以减轻服务端负担。
 
 ## 主要特色

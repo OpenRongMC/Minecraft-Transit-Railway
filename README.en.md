@@ -3,6 +3,13 @@
 [简体中文](./README.md) · English
 
 
+
+> [!NOTE]
+> **Unofficial Third-Party Port / Attribution**: This repository is an unofficial Minecraft **26.3 Fabric** port maintained by **OpenRongMC**, adapted from **[Minecraft Transit Railway (MTR)](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway)** (modified: 2026-11 / 2026-12).
+> - **Original Repository**: [https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway](https://github.com/Minecraft-Transit-Railway/Minecraft-Transit-Railway)
+> - **Original Authors**: Jonathan Ho (jonafanho) & Minecraft-Transit-Railway Contributors
+> - **License**: Preserves the upstream **[MIT License](./LICENSE-UPSTREAM-MIT)** and original copyright notice; the OpenRongMC port distribution is published under [GNU GPL-3.0](./LICENSE).
+
 _Minecraft Transit Railway_ is a [Minecraft mod](https://minecraft.wiki/w/Mods) that allows you to build your own transport network with automated trains, boats, cable cars, and planes!
 
 This is the RongMC Fabric port for Minecraft 26.3. The vehicle simulation code is separated from the Minecraft instance, reducing lag on Minecraft servers.
